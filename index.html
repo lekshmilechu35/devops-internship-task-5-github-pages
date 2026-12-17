@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lekshmi | Cloud & DevOps Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263247;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #14243e;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #14243e, #245b85);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 19px;
+        }
+
+        section {
+            padding: 55px 10%;
+        }
+
+        section h2 {
+            color: #14243e;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #1676ad;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: #1676ad;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #14243e;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Lekshmi</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm Lekshmi</h1>
+    <p>Cloud Computing & DevOps Enthusiast</p>
+    <p>Learning | Building | Deploying</p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science graduate interested in Cloud Computing
+        and DevOps. I am developing practical skills through internships
+        and hands-on projects using cloud platforms and DevOps tools.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="card"><h3>AWS</h3><p>Cloud services and infrastructure</p></div>
+        <div class="card"><h3>Microsoft Azure</h3><p>Cloud administration</p></div>
+        <div class="card"><h3>Linux</h3><p>Commands and system administration</p></div>
+        <div class="card"><h3>Git & GitHub</h3><p>Version control</p></div>
+        <div class="card"><h3>Docker</h3><p>Containerization</p></div>
+        <div class="card"><h3>Jenkins</h3><p>CI/CD pipelines</p></div>
+        <div class="card"><h3>Terraform</h3><p>Infrastructure as Code</p></div>
+        <div class="card"><h3>HTML & CSS</h3><p>Static website development</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>DevOps Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Dockerized Node.js Application</h3>
+            <p>Built and containerized a Node.js application using Docker
+            and automated image publishing with GitHub Actions.</p>
+        </div>
+        <div class="card">
+            <h3>Jenkins CI/CD Pipeline</h3>
+            <p>Created a Jenkins pipeline to automate application
+            build and testing.</p>
+        </div>
+        <div class="card">
+            <h3>Terraform Infrastructure</h3>
+            <p>Provisioned and managed an Nginx Docker container
+            using Terraform.</p>
+        </div>
+        <div class="card">
+            <h3>AWS Cloud Monitoring</h3>
+            <p>Practiced EC2 monitoring and CloudWatch dashboard
+            configuration.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in Cloud Computing and DevOps opportunities.</p>
+    <p>
+        <a href="https://github.com/lekshmilechu35" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/lekshmia33/" target="_blank">LinkedIn</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Lekshmi | Cloud & DevOps Portfolio</p>
+</footer>
+
+</body>
+</html>
