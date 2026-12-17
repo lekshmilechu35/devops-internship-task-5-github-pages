@@ -1,4 +1,5 @@
-\# Task 6 – Host a Static Website with GitHub Pages
+\#Elevate Labs Devops Internship
+\# Task 5 – Host a Static Website with GitHub Pages
 
 
 
@@ -71,4 +72,7 @@ https://github.com/lekshmilechu35/devops-internship-task-5-github-pages
 \## Outcome
 
 Successfully created and deployed a static portfolio website using GitHub Pages and learned the basics of free static website hosting.
+
+\#Lekshmi A
+\#Elevate Labs
 
