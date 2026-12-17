@@ -67,6 +67,8 @@ Add your published GitHub Pages URL here.
 
 https://github.com/lekshmilechu35/devops-internship-task-5-github-pages
 
+\#GitHub Pages URL
+https://lekshmilechu35.github.io/devops-internship-task-5-github-pages/
 
 
 \## Outcome
